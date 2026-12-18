@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Familylink Bonus Granter",
+        "description": "Überwacht einen Sensor (z. B. Vokabeln gelernt) und gewährt bei der eingestellten Delta-Überschreitung Bonuszeit auf dem konfigurierten Family-Link-Gerät — vorgemerkt, bis das Tageslimit erreicht ist.",
+        "data": {
+          "sensor": "Sensor (z. B. sensor.tool1_max_vokabeln_heute)",
+          "delta": "Delta (Schwellenwert, z. B. 30 Vokabeln)",
+          "bonus_minutes": "Bonusmenge pro Grant (Minuten)",
+          "bonus_device_id": "Bonusgerät (Family-Link-Gerät auswählen)"
+        }
+      }
+    },
+    "error": {
+      "invalid_sensor": "Bitte einen gültigen Sensor (sensor.*) auswählen",
+      "invalid_device": "Bitte ein Bonusgerät angeben"
+    },
+    "abort": {
+      "already_configured": "Dieser Sensor ist bereits als Bonus-Granter konfiguriert"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Family Link Bonus Granter",
+        "description": "Watches a sensor (e.g. vocabulary learned) and grants bonus time on the configured Family Link device whenever the configured delta is exceeded — backlogged until the device's daily limit is reached.",
+        "data": {
+          "sensor": "Sensor (e.g. sensor.phase6_Max_vokabeln_heute)",
+          "delta": "Delta (threshold, e.g. 30 vocabulary)",
+          "bonus_minutes": "Bonus amount per grant (minutes)",
+          "bonus_device_id": "Bonus device (select a Family Link device)"
+        }
+      }
+    },
+    "error": {
+      "invalid_sensor": "Please select a valid sensor (sensor.*)",
+      "invalid_device": "Please enter a bonus device"
+    },
+    "abort": {
+      "already_configured": "This sensor is already configured as a bonus granter"
+    }
+  }
+}

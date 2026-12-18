@@ -1,0 +1,12 @@
+{
+  "domain": "familylink_bonus_granter",
+  "name": "Family Link Bonus Granter",
+  "codeowners": ["@Me-xx"],
+  "config_flow": true,
+  "documentation": "https://github.com/Me-xx/BonusGranter",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Me-xx/BonusGranter/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}

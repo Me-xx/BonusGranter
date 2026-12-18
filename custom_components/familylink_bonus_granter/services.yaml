@@ -1,0 +1,12 @@
+reset_granted_total:
+  name: Bonus gesamt zurücksetzen
+  description: >-
+    Setzt den Sensor "Bonus gesamt" auf 0. Ohne Angabe von bonus_device werden
+    alle Instanzen der Integration zurückgesetzt, sonst nur die Instanz dieses Geräts.
+  fields:
+    bonus_device:
+      name: Bonusgerät
+      description: Optional — nur die Instanz dieses Geräts zurücksetzen (z. B. SM-A176B)
+      example: SM-A176B
+      selector:
+        text:
