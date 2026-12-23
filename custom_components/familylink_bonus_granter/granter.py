@@ -161,7 +161,7 @@ class FamilyLinkBonusGranter:
                 _LOGGER.info("Bonus-Sperre aktiv (%s) — %d min bleiben im Vorrat",
                              self.bonus_device, self.pending)
             return
-        limit = await self.hass.states.async_get(self.limit_entity)
+        limit = self.hass.states.get(self.limit_entity)
         if not limit or limit.state != "on":
             if self.pending:
                 _LOGGER.info("Tageslimit auf %s nicht erreicht — %d min bleiben im Vorrat",
